@@ -1,0 +1,24 @@
+{
+  "evaluation_date": "2026-06-08T13:42:21+05:00",
+  "rows": 26872,
+  "train_rows": 21497,
+  "test_rows": 5375,
+  "intent_accuracy": 0.994046511627907,
+  "macro_f1": 0.994058929394015,
+  "weighted_f1": 0.9940511704472974,
+  "human_escalation_rate": 0.018976744186046512,
+  "retrieval_intent_at_1": 0.922,
+  "retrieval_backend": "FAISS vector search over FAQ embeddings",
+  "lowest_intent_f1_scores": [
+    {"intent": "change_order", "f1": 0.973, "support": 199},
+    {"intent": "track_order", "f1": 0.985, "support": 199},
+    {"intent": "check_invoice", "f1": 0.985, "support": 200},
+    {"intent": "get_invoice", "f1": 0.987, "support": 200},
+    {"intent": "registration_problems", "f1": 0.988, "support": 200},
+    {"intent": "create_account", "f1": 0.990, "support": 199},
+    {"intent": "edit_account", "f1": 0.990, "support": 200},
+    {"intent": "cancel_order", "f1": 0.992, "support": 200},
+    {"intent": "payment_issue", "f1": 0.992, "support": 200},
+    {"intent": "contact_human_agent", "f1": 0.993, "support": 200}
+  ]
+}
