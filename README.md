@@ -1,6 +1,19 @@
 # Customer Support Assistant
 
-Streamlit chatbot for the Bitext customer support dataset.
+An intelligent customer support chatbot built with Streamlit that combines intent classification, multi-source entity extraction, FAISS-powered FAQ retrieval, and template-based response generation with automatic human escalation for sensitive or low-confidence queries.
+
+Built on the **Bitext 27K Customer Support Training Dataset**, this assistant demonstrates a complete NLP pipeline — from text preprocessing through classification, retrieval, and response generation — in a single deployable Streamlit application. It achieves **99.4% intent accuracy** and **92.2% retrieval relevance** (Intent@1), while routing only 1.9% of queries to human agents through a confidence-based escalation system.
+
+### Key Capabilities
+
+- **Intent Classification** — TF-IDF + Logistic Regression achieving 99.4% accuracy across 27+ intent categories.
+- **Entity Extraction** — Three-layer extraction: regex patterns (emails, phones, orders, money, dates), spaCy NER, and BERT token classification (`dslim/bert-base-NER`).
+- **FAQ Retrieval** — FAISS inner-product index over TF-IDF+SVD embeddings for fast, relevant answer lookup.
+- **Response Generation** — Template filling from retrieved FAQ responses with entity-aware placeholders.
+- **Human Escalation** — Automatic escalation when confidence falls below threshold or legal, medical, or security-sensitive terms are detected.
+- **Interactive UI** — Streamlit chat interface with adjustable confidence threshold, retrieval depth, conversation history, and per-message classification/retrieval details.
+
+## What It Includes
 
 ## What It Includes
 
